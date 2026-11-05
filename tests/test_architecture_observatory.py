@@ -4,6 +4,8 @@ import pathlib
 import unittest
 
 
+import utils.transport
+import utils.session
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 TOOL = ROOT / "tools" / "validate_architecture_observatory.py"
 
